@@ -1,4 +1,3 @@
-// Real-time clock
 function updateTime() {
     const timeEl = document.getElementById('time');
     const now = new Date();
