@@ -194,6 +194,37 @@ main {
     font-style: italic;
 }
 
+/* Pair Coding Section */
+.pair-coding-section {
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(71, 85, 105, 0.3);
+    border-radius: 12px;
+    padding: 3rem;
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.pair-coding-section h2 {
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.pair-coding-section > p {
+    color: #cbd5e1;
+    margin-bottom: 1.5rem;
+}
+
+.pair-coding-section .cta-btn {
+    margin-bottom: 1rem;
+}
+
+.pair-coding-section .pair-coding-note {
+    color: #94a3b8;
+    font-size: 0.9rem;
+    margin: 1rem 0 0;
+}
+
 /* Contact Section */
 .contact-section {
     background: rgba(15, 23, 42, 0.8);
@@ -302,20 +333,21 @@ footer p {
         gap: 1rem;
         font-size: 0.85rem;
     }
-    
+
     .hero h1 {
         font-size: 2.5rem;
     }
-    
+
     .contact-content {
         grid-template-columns: 1fr;
     }
-    
+
     .projects-container {
         grid-template-columns: 1fr;
     }
-    
-    .contact-section {
+
+    .contact-section,
+    .pair-coding-section {
         padding: 1.5rem;
     }
 }
